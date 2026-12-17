@@ -59,7 +59,7 @@ No grand life philosophy. Just curiosity and an unreasonable number of tabs open
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cherikakaushal&bg_color=0D1117&color=C9D1D9&line=F472B6&point=F472B6&area=true&hide_border=true&custom_title=The%20Commit%20Lore" width="98%" />
+
 
 </div>
 
