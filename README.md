@@ -59,8 +59,6 @@ No grand life philosophy. Just curiosity and an unreasonable number of tabs open
 
 <br><br>
 
-
-
 </div>
 
 ---
@@ -68,8 +66,6 @@ No grand life philosophy. Just curiosity and an unreasonable number of tabs open
 <div align="center">
 
 <sub>portfolio for the serious stuff · substack for the other stuff</sub>
-
-<br><br>
 
 <sub>still figuring it out. probably shipping something meanwhile.</sub>
 
